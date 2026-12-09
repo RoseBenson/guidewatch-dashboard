@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>About and method | Guidewatch</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2034%2034%22%3E%3Crect%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%229%22%20fill%3D%22%230f5c63%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2217.5%22%20r%3D%226%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Guidewatch changes" href="feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html" aria-label="Guidewatch home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect width="34" height="34" rx="9" fill="#0f5c63"/><path d="M8 17.5c3-5 6-7.5 9-7.5s6 2.5 9 7.5c-3 5-6 7.5-9 7.5s-6-2.5-9-7.5Z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="17" cy="17.5" r="3" fill="#fff"/></svg><span><b>Guidewatch</b><small>Guidance change monitoring</small></span></a>
+<nav aria-label="Main"><ul><li><a href="index.html">Changes</a></li><li><a href="teams.html">Teams</a></li><li><a href="content.html">Your content</a></li><li><a href="watchlist.html">Watchlist</a></li><li><a href="about.html" aria-current="page">About &amp; method</a></li></ul></nav>
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap">
+<p class="demo" role="note">Public demonstration. Guidewatch reports changes to public guidance pages; it does not review or interpret them and gives no medical advice.</p>
+<p class="demo" role="note"><strong>Sample data.</strong> The changes on this page are invented to show how Guidewatch looks and works. They did not happen.</p>
+<div class="about">
+<h1>About Guidewatch and how it works</h1>
+<p class="lead">Guidewatch tells you when an official health guidance page changes, and shows you exactly what moved, so that clinical content, patient information and protocols that rely on that page can be checked.</p>
+
+<nav class="toc" aria-label="On this page"><strong>On this page</strong><ol>
+<li><a href="#what">What it is for</a></li><li><a href="#who">Who it helps</a></li><li><a href="#how">How it works</a></li><li><a href="#read">How to read a change</a></li>
+<li><a href="#ai">AI-written summaries</a></li><li><a href="#limits" >Limits and what it does not do</a></li><li><a href="#coverage">What it watches</a></li><li><a href="#teams">Teams</a></li><li><a href="#downstream">Your content: the downstream map</a></li><li><a href="#alerts">Alerts and exports</a></li><li><a href="#data">Data and privacy</a></li></ol></nav>
+
+<h2 id="what">What it is for</h2>
+<p>Guidance changes quietly. A threshold moves, a warning is added, a page is reworded, and nobody is told. Guidewatch checks a list of official pages every day, compares each with its previous version, and reports what is different. It is a <strong>change detector</strong>: it answers "has this page changed, and how?" so that a person can decide whether it matters.</p>
+<div class="callout"><strong>It does not interpret guidance.</strong> Guidewatch never decides whether a change is clinically important, and it does not tell you what to do. It points you to the sentence that moved.</div>
+
+<h2 id="who">Who it helps</h2>
+<ul>
+<li><strong>Guideline and protocol teams</strong> who need to know when a source they cite has been updated.</li>
+<li><strong>Medical information and patient-information editors</strong> who keep leaflets, websites and apps consistent with official advice.</li>
+<li><strong>Pharmacy, nursing and education leads</strong> who maintain local pathways, training and checklists.</li>
+<li><strong>Digital health teams</strong> whose products quote official figures and thresholds.</li>
+</ul>
+
+<h2 id="how">How it works</h2>
+<ol>
+<li><strong>Each day</strong>, Guidewatch fetches every page on the watchlist (170 pages from 49 publishers), at most one request a second to any one site.</li>
+<li><strong>It keeps only the article text.</strong> Menus, scripts, cookie banners and footers are removed, so a redesign of the surrounding page does not raise a false alarm.</li>
+<li><strong>It compares sentence by sentence</strong> with the last saved copy, and pairs sentences that were reworded rather than replaced.</li>
+<li><strong>It classes each difference</strong> (figure changed, reworded, added, removed, date only) and rates it using fixed rules, described below.</li>
+<li><strong>It records the result</strong> with the date, and publishes it here, in the RSS feed and the CSV export, and to any alert channels set up.</li>
+</ol>
+<p>Safeguard: a page that comes back blank, blocked, or much shorter than before is never recorded as a change. It is listed on the <a href="watchlist.html">Watchlist</a> as unreadable so that a person looks at it.</p>
+
+<h2 id="read">How to read a change</h2>
+<p>Every change has a priority label. The label is a guide to where to look first, not a clinical judgement. Priority is never shown by colour alone.</p>
+<ul class="legend">
+<li><span class="badge high"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.5 15 14H1L8 1.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 6v4M8 11.7v.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Priority review</span><span>A number changed, or urgent or risk wording (for example &quot;call 999&quot;, doses, pregnancy, cancer) was added or removed.</span></li><li><span class="badge medium"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 11.5 11.5 3l1.5 1.5L4.5 13 2.5 13.5 3 11.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Content change</span><span>Text was added, removed or reworded without a figure moving or risk wording involved.</span></li><li><span class="badge low"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2.5" y="3.5" width="11" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 7h11M5.5 2v3M10.5 2v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Administrative</span><span>Only a review or update date, or similar housekeeping, changed.</span></li>
+</ul>
+<p>Open <em>Exact wording changes</em> on any card to see the sentence before and after. Use <em>Mark as reviewed</em> to keep track of what you have already looked at. That mark is stored only in your browser, on that device.</p>
+
+<h2 id="ai">AI-written summaries</h2>
+<p>When enabled, a short plain-English summary is written by an AI model (the model is named on each summary). It is given only the changed sentences, and told to use nothing else and to give no advice. Every summary is labelled as AI-written and sits next to the exact wording, which is always the authority. If you see a mismatch, trust the wording. Date-only changes are not summarised.</p>
+<div class="callout warn"><strong>Treat summaries as a reading aid.</strong> AI can misread context. Never act on a summary without opening the source page.</div>
+
+<h2 id="limits">Limits and what it does not do</h2>
+<ul>
+<li>It cannot tell you whether a change is clinically significant, correct, or applies to your population.</li>
+<li>It sees only what a plain web request returns. Pages that load their text with JavaScript, sit behind a login, or block automated access may be unreadable, and are listed as such.</li>
+<li>A reworded sentence is flagged even if the meaning is unchanged. A genuinely important change phrased without a number or risk word may be rated lower than it deserves. Read the medium items too.</li>
+<li>It watches the pages on its list only. Guidance published somewhere else is not seen.</li>
+<li>Changes are detected once a day, so a short-lived edit between checks can be missed.</li>
+<li>It is not a medical device and gives no medical advice. It monitors documents, not patients.</li>
+</ul>
+
+<h2 id="coverage">What it watches</h2>
+<p>Currently 170 pages from 49 publishers, including the NHS, GOV.UK, the CDC, the US Preventive Services Task Force, the American Cancer Society, the Office on Women's Health and national help-line charities, mostly covering women's health, screening, sexual health and mental health in the UK and US. The full list, with the date each last changed, is on the <a href="watchlist.html">Watchlist</a>. The list is a plain file and is easy to extend to other topics.</p>
+
+<h2 id="teams">Teams</h2>
+<p>Different groups care about different guidance. Each watched page belongs to one <strong>area</strong> (for example <em>Screening &amp; cancer</em> or <em>Sexual health &amp; contraception</em>), and a <strong>team</strong> is a set of areas, optionally limited to the UK or the US. Every team gets its own Changes page, RSS feed, CSV export and, if you want, its own Slack channel or email list, so people only see and hear about what is theirs. The <a href="teams.html">Teams page</a> lists them. A change can reach a team channel and the everyone channel without being repeated in either. Teams are defined in <code>teams.json</code> and areas can be pinned page by page in <code>watchlist.json</code>.</p>
+
+<h2 id="downstream">Your content: the downstream map</h2>
+<p>A source changing only matters if something you publish relies on it. Guidewatch can hold a map of your own content (articles, leaflets, app screens, protocols) and the watched pages each one cites. When a source changes, the change card and any alert say <em>which of your content may be affected</em> and who owns it, and the <a href="content.html">Your content</a> page flags what needs review. A piece of content stays flagged until a person records a review (<code>npm run reviewed -- &lt;id&gt;</code>), which sets its review date; only changes after that date count, and date-only edits never do. Optionally, Guidewatch opens a GitHub issue per affected item, assigned to its owner, so the review is tracked like any other task. The map is a plain file, <code>downstream.json</code>, and an adapter can build it from an existing content system.</p>
+
+<h2 id="alerts">Alerts and exports</h2>
+<ul>
+<li><strong>RSS:</strong> <a href="feed.xml">feed.xml</a> lists recent changes for any feed reader.</li>
+<li><strong>CSV:</strong> <a href="changes.csv">changes.csv</a> opens in Excel for audit trails and review logs.</li>
+<li><strong>Slack, email or webhook:</strong> an optional daily digest of new changes at or above a chosen priority, for everyone and for each team.</li>
+<li><strong>Print:</strong> the Changes page prints cleanly, with every wording section expanded and links shown in full.</li>
+</ul>
+
+<h2 id="data">Data and privacy</h2>
+<p>Guidewatch handles public web pages only. It holds no patient data and no personal data. The only thing stored about you is the "reviewed" tick, which stays in your browser. Where AI summaries are on, only the changed sentences from public pages are sent to the model provider.</p>
+<p class="meta">Last check: 2026-12-09.</p>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Guidewatch reports differences between saved copies of public web pages. It does not review, endorse or interpret clinical guidance, and it is not a source of medical advice. Always read the source page.</p>
+<p>Last check: 2026-12-09 · <a href="feed.xml">RSS feed</a> · <a href="changes.csv">Download changes (CSV)</a> · <a href="about.html#limits">Limits of this tool</a></p>
+</div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

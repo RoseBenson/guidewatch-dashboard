@@ -1,0 +1,205 @@
+[
+  {
+    "id": "sample-screening-age",
+    "name": "Sample: Cervical screening, when it is offered",
+    "url": "https://example.org/sample-screening-age",
+    "topic": "screening",
+    "area": "Screening & cancer",
+    "region": "uk",
+    "date": "2026-12-09",
+    "severity": "high",
+    "changes": [
+      {
+        "type": "reworded",
+        "before": "Screening is offered to women and people with a cervix aged 25 to 49 every 3 years.",
+        "after": "Screening is offered to women and people with a cervix aged 25 to 49 every 5 years.",
+        "numberChanged": true,
+        "numbersBefore": [
+          "25",
+          "49",
+          "3"
+        ],
+        "numbersAfter": [
+          "25",
+          "49",
+          "5"
+        ],
+        "severity": "high",
+        "note": "Number changed: 3 to 5",
+        "at": 12
+      },
+      {
+        "type": "reworded",
+        "before": "Page last reviewed: 12 March 2023",
+        "after": "Page last reviewed: 4 December 2026",
+        "numberChanged": false,
+        "severity": "low",
+        "note": "Review or update date only",
+        "at": 40
+      }
+    ],
+    "summary": {
+      "text": "The screening interval for ages 25 to 49 changed from every 3 years to every 5 years. This may affect invitation wording, patient leaflets and any reminders that state the interval.",
+      "model": "sample",
+      "generated": "2026-12-09"
+    }
+  },
+  {
+    "id": "sample-heavy-periods",
+    "name": "Sample: Heavy periods, when to get help",
+    "url": "https://example.org/sample-heavy-periods",
+    "topic": "periods",
+    "area": "Periods & gynaecology",
+    "region": "uk",
+    "date": "2026-12-09",
+    "severity": "high",
+    "changes": [
+      {
+        "type": "added",
+        "after": "Call 999 if you soak through a pad or tampon every hour and feel faint or dizzy.",
+        "severity": "high",
+        "note": "Text added",
+        "at": 9
+      },
+      {
+        "type": "removed",
+        "before": "Heavy periods are very common and rarely a sign of anything serious.",
+        "severity": "medium",
+        "note": "Text removed",
+        "at": 4
+      }
+    ],
+    "summary": {
+      "text": "A new emergency instruction was added about very heavy bleeding with faintness, and a reassurance sentence was removed. Check any content that tells people heavy periods are usually harmless.",
+      "model": "sample",
+      "generated": "2026-12-09"
+    }
+  },
+  {
+    "id": "sample-baby-movements",
+    "name": "Sample: Your baby's movements",
+    "url": "https://example.org/sample-baby-movements",
+    "topic": "pregnancy",
+    "area": "Pregnancy, fertility & postnatal",
+    "region": "uk",
+    "date": "2026-12-08",
+    "severity": "high",
+    "changes": [
+      {
+        "type": "reworded",
+        "before": "Contact your midwife straight away if you notice your baby's movements have slowed down.",
+        "after": "Contact your midwife or maternity unit straight away, day or night, if you notice your baby's movements have slowed down or changed.",
+        "numberChanged": false,
+        "severity": "high",
+        "note": "Wording changed",
+        "at": 6
+      }
+    ]
+  },
+  {
+    "id": "sample-contraception",
+    "name": "Sample: How effective is contraception?",
+    "url": "https://example.org/sample-contraception",
+    "topic": "contraception",
+    "area": "Sexual health & contraception",
+    "region": "us",
+    "date": "2026-12-07",
+    "severity": "medium",
+    "changes": [
+      {
+        "type": "added",
+        "after": "Some people find that hormonal methods change their mood.",
+        "severity": "medium",
+        "note": "Text added",
+        "at": 21
+      },
+      {
+        "type": "reworded",
+        "before": "Condoms protect against most sexually transmitted infections.",
+        "after": "Condoms help protect against many sexually transmitted infections.",
+        "numberChanged": false,
+        "severity": "medium",
+        "note": "Wording changed",
+        "at": 30
+      }
+    ]
+  },
+  {
+    "id": "sample-helpline-number",
+    "name": "Sample: Helpline contact details",
+    "url": "https://example.org/sample-helpline-number",
+    "topic": "mental health helpline",
+    "area": "Mental health & support",
+    "region": "uk",
+    "date": "2026-12-06",
+    "severity": "high",
+    "changes": [
+      {
+        "type": "reworded",
+        "before": "Call free on 0800 123 4567, every day, 24 hours.",
+        "after": "Call free on 0800 123 9999, every day, 24 hours.",
+        "numberChanged": true,
+        "numbersBefore": [
+          "0800",
+          "123",
+          "4567",
+          "24"
+        ],
+        "numbersAfter": [
+          "0800",
+          "123",
+          "9999",
+          "24"
+        ],
+        "severity": "high",
+        "note": "Number changed: 4567 to 9999",
+        "at": 3
+      }
+    ],
+    "summary": {
+      "text": "The helpline phone number changed from 0800 123 4567 to 0800 123 9999. Any leaflet, app or directory listing the old number needs updating.",
+      "model": "sample",
+      "generated": "2026-12-06"
+    }
+  },
+  {
+    "id": "sample-hrt",
+    "name": "Sample: Benefits and risks of HRT",
+    "url": "https://example.org/sample-hrt",
+    "topic": "menopause",
+    "area": "Menopause & midlife",
+    "region": "uk",
+    "date": "2026-12-05",
+    "severity": "low",
+    "changes": [
+      {
+        "type": "reworded",
+        "before": "Page last reviewed: 1 June 2023",
+        "after": "Page last reviewed: 2 December 2026",
+        "numberChanged": false,
+        "severity": "low",
+        "note": "Review or update date only",
+        "at": 2
+      }
+    ]
+  },
+  {
+    "id": "sample-chlamydia",
+    "name": "Sample: Chlamydia testing",
+    "url": "https://example.org/sample-chlamydia",
+    "topic": "chlamydia",
+    "area": "Sexual health & contraception",
+    "region": "us",
+    "date": "2026-12-04",
+    "severity": "medium",
+    "changes": [
+      {
+        "type": "added",
+        "after": "Home test kits are now available in some areas.",
+        "severity": "medium",
+        "note": "Text added",
+        "at": 14
+      }
+    ]
+  }
+]
